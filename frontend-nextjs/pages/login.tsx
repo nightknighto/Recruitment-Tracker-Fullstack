@@ -91,6 +91,7 @@ export default function Login() {
                     <DialogActions>
                         <Button>Cancel</Button>
                         <Button type='submit' disabled={processing}>Login</Button>
+                        <Button>Youtube Channel</Button>
                     </DialogActions>
                 </form>
                 <LoadingIndicator open={processing} />
